@@ -20,4 +20,4 @@ The types of messages filtered can be chosen in the dlFilter Options Dialog. For
 
 As you can see, everything except the Trivia questions has been filtered.
 
-For more detail see the [Filtering Tab on the Options Help page](https://github.com/DukeLupus/dlFilter/wiki/options#filtering).
+For more detail see the [Filtering Tab on the Options Help page](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-2:-Filters).

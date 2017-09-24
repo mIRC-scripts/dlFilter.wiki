@@ -1,6 +1,6 @@
 The channels tab is primarily where you [define which channels you want dlFilter to operate on](https://github.com/DukeLupus/dlFilter/wiki/Options:-Channels-tab#channel-list).
 
-This tab is also used for the [script Update functionality](https://github.com/DukeLupus/dlFilter/wiki/Options:-Channels-tab#dlFilter-update)
+This tab is also used for the [script Update functionality](https://github.com/DukeLupus/dlFilter/wiki/Options:-Channels-tab#dlfilter-update)
 
 ## Channel list
 The channels tab is where you can see the list of channels that dlFilter is processing,

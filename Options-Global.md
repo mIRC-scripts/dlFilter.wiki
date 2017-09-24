@@ -1,7 +1,7 @@
 dlFilter's global options allow you to:
-* [Enable or disable dlFilter's functionality](https://github.com/DukeLupus/dlFilter/wiki/Options:-Global#enable-dlfilter)
+* [Enable or disable dlFilter's functionality](https://github.com/DukeLupus/dlFilter/wiki/Options-Global#enable-dlfilter)
 (without having to unload / reload the script)
-* Show or Hide the [Filter window(s)](https://github.com/DukeLupus/dlFilter/wiki/Options:-Global#showhide-filter-windows) and [Ads window(s)](https://github.com/DukeLupus/dlFilter/wiki/Options:-Global#showhide-ads-windows)
+* Show or Hide the [Filter window(s)](https://github.com/DukeLupus/dlFilter/wiki/Options-Global#showhide-filter-windows) and [Ads window(s)](https://github.com/DukeLupus/dlFilter/wiki/Options-Global#showhide-ads-windows)
 
 ![options-channels](https://user-images.githubusercontent.com/3001893/30784441-0e3dbd7e-a14d-11e7-97ff-de90b8959f65.png)
 

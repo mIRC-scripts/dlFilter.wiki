@@ -5,7 +5,7 @@
 Annoyed by advertising messages from the various file serving bots?
 Fed up with endless channel messages by other users searching for and requesting files?
 Are the responses to your own requests getting lost in the crowd?
-Do your channel screens look like this:
+Do your channel screens look like this after only a minute or two:
 
 ![no filter](https://user-images.githubusercontent.com/3001893/30784037-27d16108-a145-11e7-9c2f-69f014b0ebcb.png)
 
@@ -29,4 +29,5 @@ For further information click one of the following links:
 - [Installation](https://github.com/DukeLupus/dlFilter/wiki/installation)
 - [Roadmap of planned enhancements](https://github.com/DukeLupus/dlFilter/wiki/roadmap)
 - [Support](https://github.com/DukeLupus/dlFilter/wiki/installation)
+- [Help & Contributions](https://github.com/DukeLupus/dlFilter/wiki/contributing)
 - [Change log](https://github.com/DukeLupus/dlFilter/wiki/change-log)

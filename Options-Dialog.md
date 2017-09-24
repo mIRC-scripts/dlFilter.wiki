@@ -2,7 +2,7 @@ The options dialog allows you to set most of dlFilter's options (with the except
 for dlFilter's custom Filter and Server windows).
 
 The options dialog consists of:
-* [Global options](https://github.com/DukeLupus/dlFilter/wiki/Options:-Global) (at the top and bottom regardless of which tab you are viewing)
+* [Global options](https://github.com/DukeLupus/dlFilter/wiki/Options-Global) (at the top and bottom regardless of which tab you are viewing)
 * [Channels tab](https://github.com/DukeLupus/dlFilter/wiki/Options:-Channels-tab)
 * [Filters tab](https://github.com/DukeLupus/dlFilter/wiki/Options:-Filters-tab)
 * [Other tab](https://github.com/DukeLupus/dlFilter/wiki/Options:-Other-tab)

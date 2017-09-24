@@ -18,4 +18,6 @@ The types of messages filtered can be chosen in the dlFilter Options Dialog. For
 
 ![trivia](https://user-images.githubusercontent.com/3001893/30784002-a8a21c4c-a144-11e7-9137-0d4bf42fb89d.png)
 
+As you can see, everything except the Trivia questions has been filtered.
+
 For more detail see the [Filtering Tab on the Options Help page](https://github.com/DukeLupus/dlFilter/wiki/options#filtering).

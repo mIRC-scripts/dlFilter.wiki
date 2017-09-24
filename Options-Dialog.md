@@ -1,4 +1,3 @@
-# Options Dialog
 The options dialog allows you to set most of dlFilter's options (with the exception of logging and line wrap options
 for dlFilter's custom Filter and Server windows).
 

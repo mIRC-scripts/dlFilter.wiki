@@ -68,7 +68,6 @@ Anyway the option is here if you need it.
 In some channels a bot regularly sets the channel topic, often to the same text.
 This option filters out these messages if they annoy.
 
-## Advert & Filter Windows
 ### Filter server responses to a separate window
 This option sends the response messages to your own requests to a separate server window.
 
@@ -77,6 +76,19 @@ but with better filtering it is now easier to see these in the main channel.
 
 However, the functionality exists (for the moment at least), and this option enables it.
 
+### Filter ALL coloured messages
+This is a VERY powerful filter, which attempts to distinguish messages from servers purely by the being coloured rather than by the words they contain. This is not a great way of filtering because some server messages are not coloured, and occasionally regular users will send coloured messages despite not being a server - and dlFilter does a pretty good job of filtering messages based on content without the need for enabling this option.
+
+If you are still getting server messages being displayed despite having other filtering options enabled then you have three options:
+
+1. Add a custom filter to stop them being displayed.
+2. Report them to the authors so that new filters can be added, or create a Pull Request for the new filters yourself (it's not difficult).
+3. Turn on this option. This is the Option of Last Resort, so use it cautiously.
+
+### Filter private messages from regular users in filtered / unfiltered channels
+Both of these options filter private messages from regular users who are in at least one common channel with you. Two options are provided as you may wish to handle filtered and unfiltered channels differently.
+
+## Advert & Filter Windows
 ### Separate dlFilter windows per connection
 If you are connecting to several servers simultaneously
 (e.g. separate networks, or several nicks on the same network)

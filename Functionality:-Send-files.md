@@ -10,8 +10,8 @@ dlFilter attempts (as best it can) to prevent this from happening. When you issu
 
 Then when a server attempts to send you a file, it matches the server name and the name of the file against the requests you have made, accepting the file if you have requested it and blocking it if not:
 * @ triggers - server name must match trigger and file-name must match the naming conventions:
-!* must have server name in the filename
-!* must have an extension of txt, zip or rar
++ must have server name in the filename
++ must have an extension of txt, zip or rar
 * ! triggers - server name must match trigger and file name must match request
 
 In addition, an extensive list of dangerous files extensions are blocked.

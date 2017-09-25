@@ -4,14 +4,14 @@ Yes - there are security measures in mIRC to try to control unsolicited sends, b
 
 As an example, suppose you request a file from user Server1 with a trigger `!Server1 MyGame.exe` - you send this request in the channel where anyone else in the channel can see you send it. Another user Serverl (spot the difference - a lower-case L instead of the numeric one) watches for requests like yours and before Server1 can reply they send you a file MyGame.exe. Yes, if your mIRC options are ok, then you might get a pop-up security box asking you to Accept the file, but most people would not spot the difference. They might then get an identical looking pop-up when Server1 tries to send you the file as well, but you might click Cancel on that one thinking it was a duplicate.
 
-dlFilter attempts (as best it can) to prevent this from happening. When you issue a file request with one of the following methods, it logs that request:
+The dlFilter firewall attempts (as best it can) to prevent this from happening. When you issue a file request with one of the following methods, it logs that request:
 * @ trigger such as `@searchxxx file name` or `@Server` to get a list of files
 * ! trigger such as `!Server file name.doc` 
 
 Then when a server attempts to send you a file, it matches the server name and the name of the file against the requests you have made, accepting the file if you have requested it and blocking it if not:
 * @ triggers - server name must match trigger and file-name must match the naming conventions:
-+ must have server name in the filename
-+ must have an extension of txt, zip or rar
+    + must have server name in the filename
+    + must have an extension of txt, zip or rar
 * ! triggers - server name must match trigger and file name must match request
 
 In addition, an extensive list of dangerous files extensions are blocked.

@@ -9,9 +9,12 @@ The dlFilter firewall attempts (as best it can) to prevent this from happening. 
 * ! trigger such as `!Server file name.doc` 
 
 Then when a server attempts to send you a file, it matches the server name and the name of the file against the requests you have made, accepting the file if you have requested it and blocking it if not:
-* @ triggers - server name must match trigger and file-name must match the naming conventions:
-    + must have server name in the filename
-    + must have an extension of txt, zip or rar
-* ! triggers - server name must match trigger and file name must match request
+* @ triggers
+    + server name must match trigger
+    + file name must contain server name
+    + file extension must be txt, zip or rar
+* ! triggers
+    + server name must match trigger
+    + file name and extension must match request
 
 In addition, an extensive list of dangerous files extensions are blocked.

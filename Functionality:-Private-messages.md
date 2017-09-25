@@ -1,9 +1,9 @@
 Private messages can be:
-1 Normal text messages
-2 Action messages
-3 Notices
-4 ctcp requests (other than VERSION and DCC requests which are handled separately)
-5 ctcp-reply messages
+1. Normal text messages
+2. Action messages
+3. Notices
+4. ctcp requests (other than VERSION and DCC requests which are handled separately)
+5. ctcp-reply messages
 
 mIRC handles these messages in two different ways:
 * Normal text and Action messages are either sent to the Single Message Window if you have enabled that in mIRC's Options / IRC, or opens a new Query window for that user. 

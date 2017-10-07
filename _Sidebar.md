@@ -14,6 +14,7 @@
   - [Ops](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-4:-Ops)
   - [Custom filters](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-5:-Custom-filters)
   - [About](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-6:-About)
+- [mIRC versions](https://github.com/DukeLupus/dlFilter/wiki/mIRC-version)
 - [Installation](https://github.com/DukeLupus/dlFilter/wiki/Installation)
 - [Roadmap](https://github.com/DukeLupus/dlFilter/wiki/Roadmap)
 - [Support](https://github.com/DukeLupus/dlFilter/wiki/Support)

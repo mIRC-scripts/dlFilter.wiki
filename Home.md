@@ -25,8 +25,8 @@ Feedback on this new version is appreciated. Now that dlFilter is hosted on Gith
 For further information click one of the following links:
 - [More detailed explanation of functionality](https://github.com/DukeLupus/dlFilter/wiki/functionality)
 - [Options](https://github.com/DukeLupus/dlFilter/wiki/Options)
-- [Installation](https://github.com/DukeLupus/dlFilter/wiki/installation)
-- [Roadmap of planned enhancements](https://github.com/DukeLupus/dlFilter/wiki/roadmap)
-- [Support](https://github.com/DukeLupus/dlFilter/wiki/installation)
-- [Help & Contributions](https://github.com/DukeLupus/dlFilter/wiki/contributing)
-- [Change log](https://github.com/DukeLupus/dlFilter/wiki/change-log)
+- [Installation](https://github.com/DukeLupus/dlFilter/wiki/Installation)
+- [Roadmap of planned enhancements](https://github.com/DukeLupus/dlFilter/wiki/Roadmap)
+- [Support](https://github.com/DukeLupus/dlFilter/wiki/Support)
+- [Help us & Contribute](https://github.com/DukeLupus/dlFilter/wiki/Contributing)
+- [Change log](https://github.com/DukeLupus/dlFilter/wiki/Change-log)

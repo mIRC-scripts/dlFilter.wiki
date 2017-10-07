@@ -17,3 +17,5 @@
   - [About](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-6:-About)
 
 - [Roadmap](https://github.com/DukeLupus/dlFilter/wiki/Roadmap)
+
+- [Change log](https://github.com/DukeLupus/dlFilter/wiki/Change-Log)

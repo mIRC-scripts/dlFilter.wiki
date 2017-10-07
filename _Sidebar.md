@@ -16,6 +16,8 @@
   - [Custom filters](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-5:-Custom-filters)
   - [About](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-6:-About)
 
+- [Installation](https://github.com/DukeLupus/dlFilter/wiki/Installation)
+
 - [Roadmap](https://github.com/DukeLupus/dlFilter/wiki/Roadmap)
 
 - [Change log](https://github.com/DukeLupus/dlFilter/wiki/Change-Log)

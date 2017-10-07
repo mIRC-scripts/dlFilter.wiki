@@ -10,8 +10,8 @@ Once you have installed it, automated or manual updates should not need you to i
 
 4. The dlFilter options dialog window will open for you to configure dlFilter to your needs.
 
-Note 1: dlFilter loads itself automatically as the first script to run 
+**Note 1:** dlFilter loads itself automatically as the first script to run 
 (or the second if you are also running sbClient).
 This avoids problems where other scripts halt events.
 
-Note 2: Some other scripts may interfere with filtering, causing various problems. In particular usage of mIRC theme system (MTS) should be avoided.
+**Note 2:** Some other scripts may interfere with filtering, causing various problems. In particular usage of mIRC theme system (MTS) should be avoided.

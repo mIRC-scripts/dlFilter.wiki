@@ -6,6 +6,7 @@
   - [Ops Chat](https://github.com/DukeLupus/dlFilter/wiki/Functionality:-Ops-chat)
   - [Private Messages](https://github.com/DukeLupus/dlFilter/wiki/Functionality:-Private-messages)
   - [Receiving Files](https://github.com/DukeLupus/dlFilter/wiki/Functionality:-Receiving-files)
+
 - [Options](https://github.com/DukeLupus/dlFilter/wiki/Options)
   - [Global](https://github.com/DukeLupus/dlFilter/wiki/Options-Global)
   - [Channels](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-1:-Channels)
@@ -14,8 +15,11 @@
   - [Ops](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-4:-Ops)
   - [Custom filters](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-5:-Custom-filters)
   - [About](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-6:-About)
+
 - [Installation](https://github.com/DukeLupus/dlFilter/wiki/Installation)
+
 - [Roadmap](https://github.com/DukeLupus/dlFilter/wiki/Roadmap)
 - [Support](https://github.com/DukeLupus/dlFilter/wiki/Support)
 - [Help us & Contribute](https://github.com/DukeLupus/dlFilter/wiki/Contributing)
+
 - [Change log](https://github.com/DukeLupus/dlFilter/wiki/Change-Log)

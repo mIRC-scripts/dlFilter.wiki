@@ -19,5 +19,7 @@
 - [Installation](https://github.com/DukeLupus/dlFilter/wiki/Installation)
 
 - [Roadmap](https://github.com/DukeLupus/dlFilter/wiki/Roadmap)
+- [Support](https://github.com/DukeLupus/dlFilter/wiki/Support)
+- [Help us & Contribute](https://github.com/DukeLupus/dlFilter/wiki/Contributing)
 
 - [Change log](https://github.com/DukeLupus/dlFilter/wiki/Change-Log)

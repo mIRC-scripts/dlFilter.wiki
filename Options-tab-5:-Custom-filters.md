@@ -28,7 +28,7 @@ Filters can contain the following wildcard characters (defined by mIRC):
 * & - when used on its own (i.e. with spaces either side) matches exactly one word.
 
 You should therefore replace existing characters in text you wish to match as follows:
-* * - replace with ?
+* \* - replace with ?
 * ? - leave as is 
 * & - replace with ?
 

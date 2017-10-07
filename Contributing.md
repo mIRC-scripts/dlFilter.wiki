@@ -1,3 +1,5 @@
+![contribute](https://user-images.githubusercontent.com/3001893/31312225-5a51a898-abb5-11e7-9ce9-0564614630be.png)
+
 dlFilter is a labour of love by two individuals, DukeLupus and Sophist.
 
 Whilst the authors do what they can, there is never enough time to provide all the support they would like or to deliver all the new functionality they have in mind.

@@ -1,3 +1,5 @@
+![mirc_logo](https://user-images.githubusercontent.com/3001893/31312032-653541e2-abb1-11e7-979e-2451ae015930.png)
+
 The current version of dlFilter requires **mIRC version 7.44 or above**. If you try to run the current version of dlFilter on a lower version of mIRC it will disable itself.
 
 If you are running a Windows IRC client other than mIRC, please think about purchasing a mIRC license in order to run dlFilter. You can download a time-limited version of mIRC for free, and then try dlFilter to see whether the combination  helps you sufficiently to justify a full mIRC license.

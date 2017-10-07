@@ -23,7 +23,7 @@ The custom filtering functionality can be enable and disabled as a whole using t
 Select the event you want to filter, enter the filter into the input box, and click Add.
 
 Filters can contain the following wildcard characters (defined by mIRC):
-* * - matches zero or more characters
+* \* - matches zero or more characters
 * ? - matches exactly one character
 * & - when used on its own (i.e. with spaces either side) matches exactly one word.
 

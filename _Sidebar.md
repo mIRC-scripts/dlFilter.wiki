@@ -8,4 +8,12 @@
   - [Receiving Files](https://github.com/DukeLupus/dlFilter/wiki/Functionality:-Receiving-files)
 
 - [Options](https://github.com/DukeLupus/dlFilter/wiki/Options)
+  - [Global](https://github.com/DukeLupus/dlFilter/wiki/Options-Global)
+  - [Channels](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-1:-Channels)
+  - [Filters](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-2:-Filters)
+  - [Other](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-3:-Other)
+  - [Ops](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-4:-Ops)
+  - [Custom filters](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-5:-Custom-filters)
+  - [About](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-6:-About)
 
+- [Roadmap](https://github.com/DukeLupus/dlFilter/wiki/Roadmap)

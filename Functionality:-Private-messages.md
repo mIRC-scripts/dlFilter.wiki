@@ -1,3 +1,5 @@
+Private messages are messages (of all forms) sent to you as an individual rather than sent to a channel. Obviously being able to exchange Private Messages with your friends is great functionality, but being pestered by private messages from people you don't know about subjects you are not interested in can be annoying, particularly when each user messaging you can result in a new mIRC window opening.
+
 Private messages can be:
 1. Normal text messages
 2. Action messages
@@ -7,12 +9,12 @@ Private messages can be:
 
 mIRC handles these messages in two different ways:
 * Normal text and Action messages are either sent to the Single Message Window if you have enabled that in mIRC's Options / IRC, or opens a new Query window for that user. 
-* The remaining types of messages are sent to the active and status windows.
+* The remaining types of messages are sent to the active and / or  status windows.
 
-It does this regardless of whether the sending user is a service userid, in a common channel with you or on your notify list.
+It does this regardless of whether the sending user already has a query window open, whether they are on your notify or highlight lists, regardless of if the user is a service userid, and regardless whether they are in a common channel with you or not.
 
 This creates two potential problems:
-1 You can have a multitude of query windows open in quick succession when you issue an @find trigger or if a spammer targets you;
+1 You can have a multitude of query windows open in quick succession when you issue an @find trigger or if a spammer targets you for a denial of service attack;
 2 Messages resulting from your own triggers can appear in a completely different window to the one you issued the trigger in. 
 
 dlFilter operates from the position that all private messages should be displayed in a consistent way and in the most appropriate window (or using the same classification, filtered out):

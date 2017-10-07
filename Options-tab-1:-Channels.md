@@ -22,9 +22,13 @@ Channel names can be either of the following two forms:
 
 If the only channel name in  the list is # (just #), then all channels you are on are filtered.
 
-## dlFilter-update
+## dlFilter update
 This script has functionality that allows it to check whether a new version of the script is available for download,
 and if it is then for you to click to tell dlFilter to download and update itself.
 
 It also has an option for you to stick with stable versions,
 or to update using more frequent but possibly buggy beta versions.
+
+dlFilter will check for new versions:
+* Whenever you open the Options dialog
+* On a regular basis (weekly if you have Betas unchecked, daily if it is checked)

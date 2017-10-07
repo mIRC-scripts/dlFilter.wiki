@@ -25,6 +25,7 @@ Feedback on this new version is appreciated. Now that dlFilter is hosted on Gith
 For further information click one of the following links:
 - [More detailed explanation of functionality](https://github.com/DukeLupus/dlFilter/wiki/functionality)
 - [Options](https://github.com/DukeLupus/dlFilter/wiki/Options)
+- [mIRC versions](https://github.com/DukeLupus/dlFilter/wiki/mIRC-versions)
 - [Installation](https://github.com/DukeLupus/dlFilter/wiki/Installation)
 - [Roadmap of planned enhancements](https://github.com/DukeLupus/dlFilter/wiki/Roadmap)
 - [Support](https://github.com/DukeLupus/dlFilter/wiki/Support)

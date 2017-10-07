@@ -5,7 +5,6 @@ The Custom filters tab allows you to define filters for the following events:
 * Channel actions
 * Channel notices
 * Channel ctcp messages
-
 * Private text
 * Private actions
 * Private notices

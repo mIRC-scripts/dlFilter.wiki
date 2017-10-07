@@ -7,5 +7,5 @@ The options dialog consists of:
 * [Filters tab](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-2:-Filters)
 * [Other tab](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-3:-Other)
 * [Ops tab](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-4:-Ops)
-* [Custom tab](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-5:-Custom)
+* [Custom tab](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-5:-Custom-filters)
 * [About tab](https://github.com/DukeLupus/dlFilter/wiki/Options-tab-6:-About)

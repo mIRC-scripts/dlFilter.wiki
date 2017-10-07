@@ -1,9 +1,3 @@
-## Roadmap
-* Ability to report lines which were not filtered when they should be
-* Merge in sbClient functionality
-
-# Releases
-
 ### 1.19 Prepare for re-release
 * Add filtering for trivia bots
 * Request and process @SearchBot-Trigger and use to avoid hacker response to search request.

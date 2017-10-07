@@ -14,8 +14,8 @@ mIRC handles these messages in two different ways:
 It does this regardless of whether the sending user already has a query window open, whether they are on your notify or highlight lists, regardless of if the user is a service userid, and regardless whether they are in a common channel with you or not.
 
 This creates two potential problems:
-1 You can have a multitude of query windows open in quick succession when you issue an @find trigger or if a spammer targets you for a denial of service attack;
-2 Messages resulting from your own triggers can appear in a completely different window to the one you issued the trigger in. 
+1. You can have a multitude of query windows open in quick succession when you issue an @find trigger or if a spammer targets you for a denial of service attack;
+2. Messages resulting from your own triggers can appear in a completely different window to the one you issued the trigger in. 
 
 dlFilter operates from the position that all private messages should be displayed in a consistent way and in the most appropriate window (or using the same classification, filtered out):
 

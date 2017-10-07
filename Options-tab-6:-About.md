@@ -1,0 +1,1 @@
+The About tab provides a brief overview of dlFilter and links to download new versions or report problems.

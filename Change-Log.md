@@ -1,3 +1,5 @@
+## 2.00 Major Re-Release
+
 ### 1.19 Prepare for re-release
 * Add filtering for trivia bots
 * Request and process @SearchBot-Trigger and use to avoid hacker response to search request.

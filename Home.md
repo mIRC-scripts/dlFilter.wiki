@@ -1,4 +1,4 @@
-# dlFilter - Filter messages on file sharing channels
+# dlFilter - Filter messages on file sharing chans
 ### Authors: DukeLupus and Sophist
 
 Annoyed by advertising messages from the various file serving bots?

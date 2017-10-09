@@ -14,4 +14,11 @@ This page is a brain dump of all the things that we would like to add to dlFilte
 ## Ongoing support
 * Convert missing filter reports into Pull Requests
 * Other bug fixing as and when bug are reported
-* Wiki improvements - additional graphics
+
+## Wiki improvements
+* On all the Functionality pages:
+  * for each section provide a screenshot of the options tab with the relevant options enclosed in a red box.
+  * On the @find or @locate page, provide example screen-shot of results with rclick menu open and descriptions of the rclick options
+  * Ops advertising - show a screen-shot of a channel with the Ops channel ad - or at least add the tet of the advert.
+  * Ops chat - show a screen-shot
+

@@ -12,6 +12,8 @@ So, your help to deliver some of this would be very welcome if you have the skil
 * Coding fixes
 * Coding new functionality
 
+The full list of things we would like to do can be found on our [Roadmap page](https://github.com/DukeLupus/dlFilter/wiki/Roadmap).
+
 Thanks in advance for any help you can give.
 
 DukeLupus & Sophist

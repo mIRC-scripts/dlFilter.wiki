@@ -1,4 +1,4 @@
-# dlFilter.mrc - Filter out messages on file sharing channels
+# dlFilter - Filter messages on file sharing channels
 ### Authors: DukeLupus and Sophist
 
 Annoyed by advertising messages from the various file serving bots?

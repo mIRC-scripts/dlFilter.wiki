@@ -6,7 +6,7 @@ If you are running a Windows IRC client other than mIRC, please think about purc
 
 If you are already running a legitimate licensed version of mIRC prior to 7.44, your license entitles you to a free upgrade to the latest version.
 
-If you are **not** running a legitimate licensed version of mIRC, please think about purchasing a license, as the time and effort that Khaled has put into writing and supporting mIRC is worth paying for.
+If you are **not** running a legitimate licensed version of mIRC, please think about purchasing a license, as the time and effort that Khaled has put into writing and supporting mIRC is worth paying for. We are pleased to be able to offer you the ability to [purchase mIRC at a 50% discount](https://www.mirc.com/register.php?coupon=MIRC-SWV0-MNKL).
 
 If you have a version of mIRC before 7.44 and do not want to upgrade, you can download and install the older dlFilter version 1.16 from our [downloads page](https://github.com/DukeLupus/dlFilter/releases). Whilst this release has far less functionality, it will still make a significant difference to your file sharing channel experience.
 

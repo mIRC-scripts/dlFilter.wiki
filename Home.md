@@ -1,15 +1,15 @@
 # dlFilter - Filter messages on file sharing chans
 ### Authors: DukeLupus and Sophist
 
+dlFilter is a text filtering script for mIRC. It is created with file sharing channels in mind.
+This script filters out the crud, leaving only the useful messages displayed in the channel.
+
 Annoyed by advertising messages from the various file serving bots?
 Fed up with endless channel messages by other users searching for and requesting files?
 Are the responses to your own requests getting lost in the crowd?
 Do your channel screens look like this after only a minute or two:
 
 ![no filter](https://user-images.githubusercontent.com/3001893/30784037-27d16108-a145-11e7-9c2f-69f014b0ebcb.png)
-
-dlFilter is a text filtering script for mIRC. It is created with file sharing channels in mind.
-This script filters out the crud, leaving only the useful messages displayed in the channel.
 
 Functions include:
 * For file sharing channels, filter out other peoples triggers, server adverts and spam, trivia questions and answers etc.

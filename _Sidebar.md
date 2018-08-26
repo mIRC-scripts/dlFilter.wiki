@@ -1,5 +1,6 @@
 [Home](https://github.com/DukeLupus/dlFilter/wiki)
 - [Functionality](https://github.com/DukeLupus/dlFilter/wiki/Functionality)
+  - [Firewall](https://github.com/DukeLupus/dlFilter/wiki/Functionality:-Firewall)
   - [@find or @locate](https://github.com/DukeLupus/dlFilter/wiki/Functionality:-@find-or-@locate)
   - [Filtering](https://github.com/DukeLupus/dlFilter/wiki/Functionality:-Filtering)
   - [Ops Advertising](https://github.com/DukeLupus/dlFilter/wiki/Functionality:-Ops-advertising)

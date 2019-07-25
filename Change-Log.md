@@ -1,3 +1,93 @@
+### 2.10 Minor Release 
+* Allow DCC Send resumes when running a file-server by not halting CTCP DCC RESUME.
+* Don't send ctcp to query window
+* Don't echo notices to active window
+* Don't echo anything to active windows which are custom windows unless an ochat window.
+* Fix DCC Get resume reported bytes received when no bytes were received.
+* If advertising DLF, check for updates daily instead of weekly.
+* Move some options between tabs in options dialogue.
+* Use $fulladdress instead of $address($nick,5)
+* Tweak ops advertising filtering to not filter if advertised version is > this version.
+* Replace capture of trigger requests using ON INPUT to use ON PARSELINE instead (in order to capture requests made by other scripts - and retries by DLF).
+* Fix misplaced channel menu lines
+* Add function to repeat Notify users on / offline to additional windows
+* Fix incorrect blocking of DCC Sends from users who have been manually trusted.
+* Fix filtering of DLF advertising messages
+* Highlight new event in debug window
+* Fix onotices when not active window
+* Fix filenames with embedded CR/LF
+* Fix trust timers not unique
+* Fix onotice users not being removed on quit
+* Handle DCC resume better when file exists but sending file has spaces replaced by underscores
+* Fix resume for files which have been renamed to remove underscores.
+* Improve file transfer stats and fix stats for resumed files.
+* Fix DCC Send tracking to cope with requests where server is DCC passive
+* Handle DCC send requests received as a result of your DCC SEND with passive set.
+* Query for searchbots if search is done for trigger not in table (to avoid blocked response files).
+* Additional filters.
+* Additional menu items.
+* Fix search responses not being autoaccepted. Triggers not being requested because @search-Triggers sent too early in channel with mode +d talk delay.
+* Remove search triggers when you leave channel so that they are re-requested when you join in case list has changed.
+* Re-request search triggers if nick search* joins or @search* called and nick/trigger is not in table.
+* Fix handling of self join / part calling routines twice.
+* Fix dlf.watch for quit server response.
+### 2.09 Minor Release
+* Fix error when DLF is being advertised by a channel op.
+* Fix 2 errors reporting spam from another user to channel ops.
+* Include web version in channel advertising and show received adverts if current version does not match
+* Fix auto-accept of @search results where search includes an apostrophe
+### 2.08 Minor Release
+* Improve options dialog display on high resolution screens (e.g. 4K) when Windows scaling is > 100%.
+* Make options dialog tab sticky (i.e. when you close and reopen dialog, active tab is maintained.
+* Fix downloads only keeping last section - may require a manual update.
+* Fix downloads when script is in a read-only directory.
+### 2.07 Minor Release
+* Option to run DLF last rather than first in order to avoid causing issues with other scripts. See Github #44.
+* Additional porn filter
+* Fix server notices shown in query window
+* Process messages (like ads) from notify users
+* Only check for updates on first connection
+* DLF.Watch timestamps coloured correctly as per mIRC timestamp setting.
+* Improvements to DLF.Watch messages
+* Only enable Ops tab if Ops in DLF channel not if only ops in non-DLF channel.
+* Respect Enable Custom Filters global setting.
+* Fix filter stats miscounting CTCP SLOTS from fileservers and notify user messages.
+* Respect global option to enable / disable Custom Filters.
+* Reactivate dialog on show of Filter / Ads windows.
+* Fix oNotice window user lists not populating on rejoin.
+* Fix oNotice available when not an op in a dlF channel.
+* Restrict autotrust to a specific network.
+* Reset watch tick counter on events not triggered by server message.
+* Handle manual trusts which include a specific network.
+* Improved handling of topics if channel window is not open.
+* Improved handling of messages from a Notify user.
+* Undernet X added as a service.
+* Prevent DLF.Watch.Log errors if watch window was closed.
+* Improved handling of DLF.Watch on servers that use tags.
+* Clean up unnecessary handling of raw messages and reduce replicated code.
+* Avoid duplicate echoing of messages to status window.
+* Add support for /MSG nick XDCC SEND as a file request.
+* Close filter window now closes / hides (depending on keep in background) all Filter / FilterSearch windows.
+* Options dialog is now associated with active window's connection so show of Filter / Ads makes correct window active.
+* On start / load warn user if "Options/Sounds/Requests/Send '!nick file' as Private Message" is checked (since it misdirects triggers).
+* Fix interception of DCC ACCEPT CTCP messages preventing DCC SEND resumes.
+* Alert user if requested file already exists and mIRC is set to Cancel DCCs.
+* Improve DCC SEND start / resume / finished / interrupted messages.
+### 2.06 Minor Release
+* Option to disable version checking
+### 2.05 Minor Release
+* Handle filtering of op events better (i.e. show voice / part of voiced users if settings allow)
+* Do not display ctcp SLOTS for notify users
+* Fix version checking
+### 2.04 Minor Release 
+* Record ctcp requests and process replies.
+### 2.03 Minor Release 
+* Add option to prevent new query windows opening
+### 2.02 Minor Release 
+* Fix file get requests failing if e.g. ::INFO:: is included in the request
+### 2.01 Minor Release 
+* Send file blocking messages to common channel.
+* Close dialog when updating
 ## 2.00 Major Re-Release
 
 ### 1.19 Prepare for re-release

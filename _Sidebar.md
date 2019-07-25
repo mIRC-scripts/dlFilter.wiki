@@ -22,3 +22,4 @@
 - [Support](https://github.com/DukeLupus/dlFilter/wiki/Support)
 - [Help us & Contribute](https://github.com/DukeLupus/dlFilter/wiki/Contributing)
 - [Change log](https://github.com/DukeLupus/dlFilter/wiki/Change-Log)
+- [Creating a new release](https://github.com/DukeLupus/dlFilter/wiki/Creating-a-new-release)
